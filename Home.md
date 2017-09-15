@@ -1,4 +1,5 @@
-Welcome to the finalProjectICC wiki!
+Welcome to the finalProjectICC wiki!  
+
 Diagrama de actividades
 ![Diagrama de actividades](https://scontent-frt3-1.xx.fbcdn.net/v/t1.0-9/21742978_1914013155292573_7451258448024636949_n.jpg?oh=09b2a879536271663a620e568fef7a9f&oe=5A556797)
 Diagrama de casos de uso
